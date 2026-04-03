@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+
+  app:
+    build: ./user_service
+    container_name: user-service
+    ports:
+      - "3000:3000"
+
+    environment:
+      PORT: 3000
+      SERVICE_NAME: user-service
+    restart: always
